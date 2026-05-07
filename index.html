@@ -2,26 +2,23 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/fitlink/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <meta name="theme-color" content="#0f0f0f" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <link rel="manifest" href="/fitlink/manifest.json" />
+    <link rel="manifest" href="/manifest.json" />
     <title>FitLink</title>
-    <script type="module" crossorigin src="/fitlink/assets/index-Cj165Kw4.js"></script>
-    <link rel="stylesheet" crossorigin href="/fitlink/assets/index-DwFv_RVr.css">
   </head>
   <body>
     <div id="root"></div>
     <script>
-      // Auto-detect shared API. Same-origin (/api) when served by server.js.
-      // On Vite dev (:5173), check :3000 for the shared server.
       if (window.location.port === "5173") {
         window.__FITLINK_API__ = "http://localhost:3000/api";
       } else {
         window.__FITLINK_API__ = "/api";
       }
     </script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
