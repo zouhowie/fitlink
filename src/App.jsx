@@ -26,7 +26,7 @@ export default function App() {
 
   return (
     <UserContext.Provider value={{ user, setUser }}>
-      <BrowserRouter>
+      <BrowserRouter basename={window.location.host.includes("github.io") ? "/fitlink" : "/"}>
         <Routes>
           <Route
             path="/auth"
